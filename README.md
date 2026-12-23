@@ -1,23 +1,46 @@
-# Matt Hodges
+<h1 align="center">Hi 👋, I'm Matt</h1>
+<h3 align="center">Systems Administrator · Cloud & DevOps</h3>
 
-Systems administrator: Linux, AWS and IT. Manchester, UK.
+<p align="center">
+  <a href="mailto:contact@matthodges.uk"><img src="https://img.shields.io/badge/Email-contact%40matthodges.uk-informational?style=flat&logo=gmail&color=blue"/></a>
+  <a href="https://www.linkedin.com/in/matt--hodges/"><img src="https://img.shields.io/badge/LinkedIn-connect-blue?style=flat&logo=linkedin"/></a>
+</p>
 
-[matthodges.uk](https://matthodges.uk) · [CV](https://matthodges.uk/cv.html) · [LinkedIn](https://www.linkedin.com/in/matt--hodges/) · [contact@matthodges.uk](mailto:contact@matthodges.uk)
+---
 
-I'm the sole IT and systems administrator at Fixter, a fully remote company with staff in six countries. I look after identity and access, AWS, security, and a fleet of 60+ Macs and phones. Before that I spent nearly seven years at THG Ingenuity, going from apprentice to Cloud & Infrastructure Engineer.
+### 🧰 About me
 
-Recently I moved every AWS user to least-privilege access with MFA-gated elevation, all in Terraform, and took the company's Security Hub CIS score from 21 failing controls to above its 90% target.
+- 🛠️ I run IT/sysadmin for a tech company -- infrastructure, access control, and the tooling that keeps the business moving day to day.
+- ☁️ Deep in AWS -- IAM and access architecture, Identity Center, security guardrails, backups.
+- 🧱 I'd rather fix the root cause than patch the symptom -- documentation and automation over repeat manual fixes.
+- 🔧 Currently reworking an org's IAM model: moving from static roles toward Identity Center, permission sets and just-in-time elevation.
 
-## Projects
+### 🧑‍💻 Tech &amp; tools
 
-- **[Tavern Vault](https://github.com/Nextera-Matt/tavern-vault)**: a D&D table in one browser tab, with character sheets, a live battle map, dice, and voice and video calls. TypeScript, Node, Next.js and SQLite. Live at [tavernvault.co.uk](https://tavernvault.co.uk).
-- **[support-dashboard](https://github.com/Nextera-Matt/support-dashboard)**: tickets from three support platforms in one view, with role-based access and a two-tier cache. A runnable PHP recreation of a tool I built at THG.
-- **[ooh-alerting](https://github.com/Nextera-Matt/ooh-alerting)**: decides which out-of-hours tickets should page someone, with four escalation tiers, deduplication and an audit log. Also a PHP recreation.
-- **[matthodges.uk](https://github.com/Nextera-Matt/matthodges.uk)**: my portfolio, deployed by GitHub Actions on every push.
+<p align="left">
+  <img src="https://img.shields.io/badge/AWS-%23FF9900.svg?style=flat&logo=amazon-aws&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Terraform-%235835CC.svg?style=flat&logo=terraform&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Bash-4EAA25?style=flat&logo=gnu-bash&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Jira-0052CC?style=flat&logo=jira&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Notion-000000?style=flat&logo=notion&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=github-actions&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white"/>
+</p>
 
-## What I work with
+### 📊 GitHub stats
 
-- **Cloud:** AWS (IAM, ECS, CloudFront, GuardDuty, Security Hub), Terraform, GitHub Actions
-- **Linux:** Rocky, AlmaLinux and RHEL, networking, DNS, iptables/nftables, RAID/LVM
-- **Automation and monitoring:** Bash, Python, Ansible, Zabbix
-- **IT and identity:** Google Workspace, Jamf, 1Password, Jira Service Management
+<p align="left">
+  <img src="https://github-readme-stats.vercel.app/api?username=Nextera-Matt&show_icons=true&theme=tokyonight" height="165"/>
+  <img src="https://streak-stats.demolab.com/?user=Nextera-Matt&theme=tokyonight" height="165"/>
+</p>
+
+### 📫 Reach me
+
+- Email: [contact@matthodges.uk](mailto:contact@matthodges.uk)
+- [LinkedIn](https://www.linkedin.com/in/matt--hodges/)
+
+<p align="left">
+  <img src="https://komarev.com/ghpvc/?username=Nextera-Matt&style=flat"/>
+</p>
